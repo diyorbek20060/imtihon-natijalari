@@ -10,8 +10,13 @@ def ortacha_ball():
     if not natijalar:
         return 0
     return sum(t["ball"] for t in natijalar) / len(natijalar)
+def eng_yuqori():
+    return max(natijalar, key=lambda x: x["ball"])
 qosh("Ali", 85)
-qosh("Vali", 62)
+qosh("Vali", 54)
 qosh("Sardor", 94)
+qosh("Madina", 78)
 royxat()
 print(f"O'rtacha ball: {ortacha_ball():.2f}")
+top = eng_yuqori()
+print(f"Eng yuqori natija: {top['ism']} ({top['ball']} ball)")
